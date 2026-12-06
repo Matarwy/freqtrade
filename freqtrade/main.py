@@ -21,6 +21,8 @@ from freqtrade.loggers import setup_logging_pre
 from freqtrade.system import asyncio_setup, gc_set_threshold, print_version_info
 
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("freqtrade")
 
 
