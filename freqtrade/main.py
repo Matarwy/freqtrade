@@ -8,6 +8,11 @@ import logging
 import sys
 from typing import Any
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 # check min. python version
 if sys.version_info < (3, 10):  # pragma: no cover  # noqa: UP036
@@ -21,6 +26,8 @@ from freqtrade.loggers import setup_logging_pre
 from freqtrade.system import asyncio_setup, gc_set_threshold, print_version_info
 
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("freqtrade")
 
 
